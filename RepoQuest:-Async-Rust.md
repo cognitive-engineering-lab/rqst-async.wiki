@@ -13,6 +13,7 @@ To get started, follow these steps:
 1. Install [RepoQuest]. (Don't forget to setup Github authentication as described in the RepoQuest README.)
 2. Run `repo-quest` in your terminal.
 3. When prompted, provide `cognitive-engineering-lab/rqst-async` as the quest source.
+4. Follow the instructions in the CLI to proceed.
 
 If you run into any issues, you can [post on our public Zulip][zulip] or [file an issue][rq-issues] on the repo-quest repository (not here).
 

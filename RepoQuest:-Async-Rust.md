@@ -1,4 +1,6 @@
-This repository is a [RepoQuest] tutorial to learn about the async/await features in Rust. RepoQuest teaches you programming concepts interactively: you will work as a backend developer on a Github repository containing a small web app. RepoQuest will file issues that contain async-related challenges and background information, which you will resolve with pull requests. You can see a preview of the tasks in the [issue list] for this repo. The chapters are:
+This repository is a [RepoQuest] tutorial to learn about the async/await features in Rust. RepoQuest teaches you programming concepts interactively: you will work as a backend developer on a Github repository containing a small web app. RepoQuest will file issues that contain async-related challenges and background information, which you will resolve with pull requests. This quest assumes you have a basic familiarity with Rust, at least up to [Chapter 12] of TRPL.
+
+You can see a preview of the tasks in the [issue list] for this repo. The chapters are:
 
 1. Async and Await
 2. Joining Futures
@@ -21,3 +23,4 @@ If you run into any issues, you can [post on our public Zulip][zulip] or [file a
 [issue list]: https://github.com/cognitive-engineering-lab/rqst-async/issues
 [zulip]: https://cognitive-engineering-lab.zulipchat.com/#narrow/channel/453057-repo-quest
 [rq-issues]: https://github.com/cognitive-engineering-lab/repo-quest
+[Chapter 12]: https://doc.rust-lang.org/book/ch12-00-an-io-project.html

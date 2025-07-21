@@ -1,4 +1,4 @@
-This repository is a [RepoQuest] tutorial to learn about the async/await features in Rust. RepoQuest teaches you programming concepts interactively: you will work as a backend developer on a Github repository containing a small web app. RepoQuest will file issues that contain async-related challenges and background information, which you will resolve with pull requests. For more about RepoQuest, check out this 3-minute video overview:
+This repository is a [RepoQuest] tutorial developed by the [Cognitive Engineering Lab] at Brown University to help you learn about the async/await features in Rust. RepoQuest teaches you programming concepts interactively: you will work as a backend developer on a Github repository containing a small web app. RepoQuest will file issues that contain async-related challenges and background information, which you will resolve with pull requests. For more about RepoQuest, check out this 3-minute video overview:
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=AW_U4WLZJLU" target="_blank">
  <img src="http://img.youtube.com/vi/AW_U4WLZJLU/maxresdefault.jpg" alt="Watch the video" height="300" />
@@ -29,3 +29,4 @@ If you run into any issues, you can [post on our public Zulip][zulip] or [file a
 [zulip]: https://cognitive-engineering-lab.zulipchat.com/#narrow/channel/453057-repo-quest
 [rq-issues]: https://github.com/cognitive-engineering-lab/repo-quest
 [Chapter 12]: https://doc.rust-lang.org/book/ch12-00-an-io-project.html
+[Cognitive Engineering Lab]: https://cel.cs.brown.edu/

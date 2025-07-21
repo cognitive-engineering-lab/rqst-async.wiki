@@ -6,6 +6,7 @@ This repository is a [RepoQuest] tutorial to learn about the async/await feature
 
 This quest assumes you have a basic familiarity with Rust, at least up to [Chapter 12] of TRPL. You can see a preview of the tasks in the [issue list] for this repo. The chapters are:
 
+1. Warmup
 1. Async and Await
 2. Joining Futures
 3. Spawning Tasks

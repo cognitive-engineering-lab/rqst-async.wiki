@@ -1,4 +1,8 @@
-This repository is a [RepoQuest] tutorial to learn about the async/await features in Rust. RepoQuest teaches you programming concepts interactively: you will work as a backend developer on a Github repository containing a small web app. RepoQuest will file issues that contain async-related challenges and background information, which you will resolve with pull requests. For more about RepoQuest, check out this 3-minute video overview: https://www.youtube.com/watch?v=AW_U4WLZJLU
+This repository is a [RepoQuest] tutorial to learn about the async/await features in Rust. RepoQuest teaches you programming concepts interactively: you will work as a backend developer on a Github repository containing a small web app. RepoQuest will file issues that contain async-related challenges and background information, which you will resolve with pull requests. For more about RepoQuest, check out this 3-minute video overview:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=AW_U4WLZJLU" target="_blank">
+ <img src="http://img.youtube.com/vi/AW_U4WLZJLU/maxresdefault.jpg" alt="Watch the video" height="300" />
+</a>
 
 This quest assumes you have a basic familiarity with Rust, at least up to [Chapter 12] of TRPL. You can see a preview of the tasks in the [issue list] for this repo. The chapters are:
 
